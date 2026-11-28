@@ -14,7 +14,7 @@ jobs:
       - name: Setup Remote Environment
         run: |
           # تنظیم رمز عبور برای یوزر ادمین ویندوز
-          net user vahediadmin V@hedi1981!
+          net user runneradmin Cynet@2026!
           
           # فعال‌سازی ریموت دسکتاپ در رجیستری و فایروال
           Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
@@ -30,8 +30,8 @@ jobs:
           Write-Host "========================================="
           Write-Host "WINDOWS SERVER RDP IP:"
           & "C:\Program Files\Tailscale\tailscale.exe" ip -4
-          Write-Host "Username: vahediadmin"
-          Write-Host "Password: V@hedi1981!"
+          Write-Host "Username: runneradmin"
+          Write-Host "Password: Cynet@2026!"
           Write-Host "========================================="
 
       - name: Keep Environment Active
